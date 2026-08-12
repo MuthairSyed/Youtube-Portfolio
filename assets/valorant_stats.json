@@ -1,0 +1,83 @@
+{
+    "kd": "0.79",
+    "headshot": "18%",
+    "winrate": "60%",
+    "rank": "Platinum 3",
+    "peak_rank": "Diamond 3",
+    "clan": "Na",
+    "agents": [
+        {
+            "name": "Miks",
+            "role": "Agent",
+            "icon": "https://media.valorant-api.com/agents/7c8a4701-4de6-9355-b254-e09bc2a34b72/displayicon.png",
+            "matches": 3,
+            "winrate": "66.7%",
+            "kd": "0.72",
+            "hs": "12.8%"
+        },
+        {
+            "name": "Jett",
+            "role": "Duelist",
+            "icon": "https://media.valorant-api.com/agents/add6443a-41bd-e414-f6ad-e58d267f4e95/displayicon.png",
+            "matches": 1,
+            "winrate": "0%",
+            "kd": "0.94",
+            "hs": "32.7%"
+        },
+        {
+            "name": "Reyna",
+            "role": "Duelist",
+            "icon": "https://media.valorant-api.com/agents/a3bfb853-43b2-7238-a4f1-ad90e9e46bcc/displayicon.png",
+            "matches": 1,
+            "winrate": "100%",
+            "kd": "0.82",
+            "hs": "13.9%"
+        }
+    ],
+    "weapons": [
+        {
+            "name": "Phantom",
+            "category": "Assault Rifles",
+            "kills": 21,
+            "icon": "https://media.valorant-api.com/weapons/ee8e8d15-496b-07ac-e5f6-8fae5d4c7b1a/displayicon.png"
+        },
+        {
+            "name": "Vandal",
+            "category": "Assault Rifles",
+            "kills": 16,
+            "icon": "https://media.valorant-api.com/weapons/9c82e19d-4575-0200-1a81-3eacf00cf872/displayicon.png"
+        },
+        {
+            "name": "Bulldog",
+            "category": "Assault Rifles",
+            "kills": 8,
+            "icon": "https://media.valorant-api.com/weapons/ae3de142-4d85-2547-dd26-4e90bed35cf7/displayicon.png"
+        },
+        {
+            "name": "Ghost",
+            "category": "Sidearms",
+            "kills": 5,
+            "icon": "https://media.valorant-api.com/weapons/1baa85b4-4c70-1284-64bb-6481dfc3bb4e/displayicon.png"
+        },
+        {
+            "name": "Spectre",
+            "category": "SMGs",
+            "kills": 4,
+            "icon": "https://media.valorant-api.com/weapons/462080d1-4035-2937-7c09-27aa2a5c27a7/displayicon.png"
+        },
+        {
+            "name": "Guardian",
+            "category": "Assault Rifles",
+            "kills": 2,
+            "icon": "https://media.valorant-api.com/weapons/4ade7faa-4cf1-8376-95ef-39884480959b/displayicon.png"
+        },
+        {
+            "name": "Classic",
+            "category": "Sidearms",
+            "kills": 1,
+            "icon": "https://media.valorant-api.com/weapons/29a0cfab-485b-f5d5-779a-b59f85e204a8/displayicon.png"
+        }
+    ],
+    "updated_at": 1786509783,
+    "last_attempt": 1786509783
+}

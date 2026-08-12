@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Security: Disable directory browsing
+    Options -Indexes
+
+    # Rewrite /admin to admin.php
+    RewriteRule ^admin/?$ admin.php [L,QSA]
+
+    # Extensionless PHP URLs (e.g. /admin -> admin.php)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.php -f
+    RewriteRule ^(.*)$ $1.php [L,QSA]
+</IfModule>

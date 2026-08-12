@@ -1,0 +1,9 @@
+# Logs & Debug Output
+*.log
+assets/error.log
+assets/smtp_debug.log
+assets/mails_sent.txt
+
+# OS Junk
+.DS_Store
+Thumbs.db

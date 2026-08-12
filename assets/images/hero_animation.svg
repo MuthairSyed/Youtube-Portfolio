@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 600" width="100%" height="100%">
+  <defs>
+    <!-- Dark Background Gradient -->
+    <linearGradient id="hero-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1118"/>
+      <stop offset="50%" stop-color="#0f1923"/>
+      <stop offset="100%" stop-color="#18232e"/>
+    </linearGradient>
+
+    <!-- Neon Glows -->
+    <filter id="glow-cyan-hero" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <filter id="glow-red-hero" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+
+    <!-- Tactical Grid Pattern -->
+    <pattern id="tactical-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00f0ff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+
+    <!-- Animations -->
+    <style>
+      @keyframes glitchText {
+        0% { transform: translate(0); text-shadow: 2px 0 #ff4655, -2px 0 #00f0ff; }
+        25% { transform: translate(-2px, 1px); text-shadow: -2px 0 #ff4655, 2px 0 #00f0ff; }
+        50% { transform: translate(2px, -1px); text-shadow: 2px 0 #00f0ff, -2px 0 #ff4655; }
+        75% { transform: translate(-1px, 2px); text-shadow: -1px 0 #ff4655, 1px 0 #00f0ff; }
+        100% { transform: translate(0); text-shadow: 2px 0 #ff4655, -2px 0 #00f0ff; }
+      }
+
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.3; transform: scale(1.3); }
+      }
+
+      @keyframes particleFloat1 {
+        0% { transform: translate(0, 0); opacity: 0.2; }
+        50% { transform: translate(30px, -40px); opacity: 0.8; }
+        100% { transform: translate(0, 0); opacity: 0.2; }
+      }
+
+      @keyframes particleFloat2 {
+        0% { transform: translate(0, 0); opacity: 0.3; }
+        50% { transform: translate(-40px, 30px); opacity: 0.9; }
+        100% { transform: translate(0, 0); opacity: 0.3; }
+      }
+
+      @keyframes scanlineMove {
+        0% { transform: translateY(0); }
+        100% { transform: translateY(600px); }
+      }
+
+      .glitch-anim {
+        animation: glitchText 3s infinite ease-in-out;
+      }
+
+      .live-pulse {
+        animation: pulseDot 1.8s infinite ease-in-out;
+        transform-origin: center;
+      }
+
+      .p1 { animation: particleFloat1 6s infinite ease-in-out; }
+      .p2 { animation: particleFloat2 8s infinite ease-in-out; }
+
+      .scanline-bar {
+        animation: scanlineMove 8s linear infinite;
+      }
+
+      .btn-hover {
+        transition: transform 0.3s;
+      }
+      .btn-hover:hover {
+        transform: scale(1.04);
+      }
+    </style>
+  </defs>
+
+  <!-- Base Dark Background -->
+  <rect width="1200" height="600" fill="url(#hero-bg-grad)"/>
+
+  <!-- Tactical Cyber Grid Overlay -->
+  <rect width="1200" height="600" fill="url(#tactical-grid)"/>
+
+  <!-- Floating Cyan & Red Ambient Particles -->
+  <circle cx="200" cy="150" r="4" fill="#00f0ff" class="p1" filter="url(#glow-cyan-hero)"/>
+  <circle cx="450" cy="400" r="5" fill="#ff4655" class="p2" filter="url(#glow-red-hero)"/>
+  <circle cx="850" cy="120" r="3" fill="#00f0ff" class="p2" filter="url(#glow-cyan-hero)"/>
+  <circle cx="1050" cy="480" r="4" fill="#ff4655" class="p1" filter="url(#glow-red-hero)"/>
+
+  <!-- Moving HUD Scanline Effect -->
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="#00f0ff" stroke-opacity="0.15" stroke-width="3" class="scanline-bar"/>
+
+  <!-- Header Bar Navigation Mock -->
+  <g transform="translate(0, 0)">
+    <rect width="1200" height="70" fill="#090e14" opacity="0.9"/>
+    <line x1="0" y1="70" x2="1200" y2="70" stroke="#1f2d3d" stroke-width="1"/>
+
+    <!-- Site Logo -->
+    <image href="https://i.postimg.cc/vmyvBWp1/weblogotrans.png" x="40" y="15" height="40" />
+
+    <!-- Status HUD Widget -->
+    <g transform="translate(850, 20)">
+      <rect width="170" height="30" rx="4" fill="#0f1923" stroke="#00f0ff" stroke-width="1"/>
+      <circle cx="20" cy="15" r="5" fill="#00f0ff" class="live-pulse" filter="url(#glow-cyan-hero)"/>
+      <text x="35" y="20" fill="#00f0ff" font-family="'Inter', sans-serif" font-size="11" font-weight="bold" letter-spacing="1">STATUS: OFFLINE</text>
+    </g>
+
+    <g transform="translate(1035, 20)">
+      <rect width="130" height="30" rx="4" fill="#0f1923" stroke="#ff4655" stroke-width="1"/>
+      <circle cx="18" cy="15" r="5" fill="#ff4655" class="live-pulse" filter="url(#glow-red-hero)"/>
+      <text x="32" y="20" fill="#ff4655" font-family="'Inter', sans-serif" font-size="11" font-weight="bold" letter-spacing="1">AGENT: JETT</text>
+    </g>
+  </g>
+
+  <!-- HERO MAIN CONTENT (LEFT SIDE) -->
+  <g transform="translate(70, 120)">
+    <!-- Jett Main Tag Badge -->
+    <g transform="translate(0, 30)">
+      <rect width="250" height="32" rx="4" fill="#142230" stroke="#00f0ff" stroke-width="1.5"/>
+      <text x="15" y="21" fill="#00f0ff" font-family="'Outfit', sans-serif" font-size="13" font-weight="bold" letter-spacing="1.5">
+        💨 JETT MAIN // DUELIST
+      </text>
+    </g>
+
+    <!-- Glitch Animated Hero Main Title -->
+    <text x="0" y="140" fill="#ffffff" font-family="'Arial Black', 'Impact', sans-serif" font-size="82" font-weight="900" letter-spacing="6" class="glitch-anim">
+      SANJANA
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="180" fill="#a0b4c8" font-family="'Inter', sans-serif" font-size="18" font-weight="600" letter-spacing="2">
+      CASUAL FPS GAMER &amp; CONTENT CREATOR 🎮💖
+    </text>
+
+    <!-- Performance HUD Grid -->
+    <g transform="translate(0, 215)">
+      <!-- K/D Box -->
+      <rect x="0" y="0" width="135" height="75" rx="6" fill="#111c27" stroke="#ff4655" stroke-width="1.5"/>
+      <text x="15" y="28" fill="#7a8c9e" font-family="'Inter', sans-serif" font-size="11" font-weight="bold">☠️ K/D RATIO</text>
+      <text x="15" y="58" fill="#ff4655" font-family="'Outfit', sans-serif" font-size="24" font-weight="900" filter="url(#glow-red-hero)">1.2</text>
+
+      <!-- Headshot Box -->
+      <rect x="150" y="0" width="135" height="75" rx="6" fill="#111c27" stroke="#00f0ff" stroke-width="1.5"/>
+      <text x="165" y="28" fill="#7a8c9e" font-family="'Inter', sans-serif" font-size="11" font-weight="bold">🎯 HEADSHOT%</text>
+      <text x="165" y="58" fill="#00f0ff" font-family="'Outfit', sans-serif" font-size="22" font-weight="900" filter="url(#glow-cyan-hero)">25.83%</text>
+
+      <!-- Winrate Box -->
+      <rect x="300" y="0" width="135" height="75" rx="6" fill="#111c27" stroke="#ff4655" stroke-width="1.5"/>
+      <text x="315" y="28" fill="#7a8c9e" font-family="'Inter', sans-serif" font-size="11" font-weight="bold">🏆 WIN RATE</text>
+      <text x="315" y="58" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="22" font-weight="900">46.00%</text>
+
+      <!-- Rank Box -->
+      <rect x="450" y="0" width="135" height="75" rx="6" fill="#111c27" stroke="#00f0ff" stroke-width="1.5"/>
+      <text x="465" y="28" fill="#7a8c9e" font-family="'Inter', sans-serif" font-size="11" font-weight="bold">🛡️ COMP RANK</text>
+      <text x="465" y="58" fill="#00f0ff" font-family="'Outfit', sans-serif" font-size="20" font-weight="900">Diamond</text>
+    </g>
+
+    <!-- Action Buttons -->
+    <g transform="translate(0, 325)">
+      <!-- View Clips Button -->
+      <g class="btn-hover">
+        <polygon points="0,0 180,0 200,48 20,48" fill="#00f0ff" filter="url(#glow-cyan-hero)"/>
+        <text x="100" y="30" fill="#0b1118" font-family="'Outfit', sans-serif" font-size="14" font-weight="900" text-anchor="middle" letter-spacing="1">
+          🎬 VIEW CLIPS
+        </text>
+      </g>
+
+      <!-- Join Lobby Button -->
+      <g transform="translate(220, 0)" class="btn-hover">
+        <polygon points="0,0 180,0 200,48 20,48" fill="#ff4655" filter="url(#glow-red-hero)"/>
+        <text x="100" y="30" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="14" font-weight="900" text-anchor="middle" letter-spacing="1">
+          🎧 JOIN LOBBY
+        </text>
+      </g>
+    </g>
+  </g>
+
+  <!-- HERO RIGHT SIDE: PLAYER CARD BANNER -->
+  <g transform="translate(730, 150)">
+    <!-- Outer Card Frame -->
+    <rect width="400" height="380" rx="12" fill="#101a24" stroke="#ff4655" stroke-width="2"/>
+    
+    <!-- Player Card Header -->
+    <rect width="400" height="180" rx="12" fill="#172433"/>
+    
+    <!-- Gamer Avatar -->
+    <image href="https://i.postimg.cc/W38tGNRc/gamer-girl-avatar.png" x="125" y="25" width="150" height="150"/>
+
+    <!-- Player Tag & Status -->
+    <text x="200" y="225" fill="#ffffff" font-family="'Outfit', sans-serif" font-size="22" font-weight="bold" text-anchor="middle">
+      AURORAxyt<tspan fill="#ff4655">#live</tspan>
+    </text>
+
+    <text x="200" y="255" fill="#00f0ff" font-family="'Inter', sans-serif" font-size="13" font-weight="600" text-anchor="middle">
+      PRIMARY DUELIST // JETT MAIN
+    </text>
+
+    <!-- Stats Table inside Player Card -->
+    <g transform="translate(30, 280)">
+      <rect width="340" height="75" rx="6" fill="#0b121a" stroke="#1f2d3d"/>
+      <text x="20" y="30" fill="#7a8c9e" font-family="sans-serif" font-size="11">GAMES: <tspan fill="#ffffff" font-weight="bold">VALORANT / CS2</tspan></text>
+      <text x="190" y="30" fill="#7a8c9e" font-family="sans-serif" font-size="11">PRIMARY AIM: <tspan fill="#00f0ff" font-weight="bold">25.8% HS</tspan></text>
+      
+      <text x="20" y="55" fill="#7a8c9e" font-family="sans-serif" font-size="11">CLAN: <tspan fill="#ff4655" font-weight="bold">NA</tspan></text>
+      <text x="190" y="55" fill="#7a8c9e" font-family="sans-serif" font-size="11">STREAM: <tspan fill="#00f0ff" font-weight="bold">YOUTUBE LIVE</tspan></text>
+    </g>
+  </g>
+</svg>

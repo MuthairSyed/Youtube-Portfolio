@@ -1,0 +1,96 @@
+{
+    "rig": {
+        "cpu": "AMD Ryzen 7 7435HS",
+        "gpu": "NVIDIA RTX 3050 Laptop GPU",
+        "mouse": "Cosmicbyte Falcon",
+        "mouse_sens": "800 DPI // 0.25 In-Game",
+        "keyboard": "Ajazz AK680",
+        "display": "Laptop Display 144Hz"
+    },
+    "videos": [
+        {
+            "url": "https://www.youtube.com/shorts/keMSywbSIO8",
+            "title": "",
+            "desc": "",
+            "tags": [
+                "Valorant",
+                "Diamond",
+                "Strategy"
+            ],
+            "active": true
+        },
+        {
+            "url": "https://www.youtube.com/live/rIoP0n_x8W4?si=IVWMeqY4nDUWd6pP",
+            "title": "",
+            "desc": "A deep dive breakdown showing spray patterns, crosshair placements, and muscle memory training routines for CS2 rifles.",
+            "tags": [
+                "CS2",
+                "Recoil",
+                "Rifle",
+                "Tutorial"
+            ],
+            "active": false
+        },
+        {
+            "url": "https://www.youtube.com/watch?v=XtGqNiiWF_Q",
+            "title": "",
+            "desc": "Uncut live compilation match highlight of my overtime 1v5 defuse clutch to win the tournament qualifiers on Mirage B-site.",
+            "tags": [
+                "CS2",
+                "1v5",
+                "Clutch",
+                "Stream Clip"
+            ],
+            "active": false
+        },
+        {
+            "url": "https://www.youtube.com/live/i3o5VhdefAk?si=03Y3nd8m6R3NbL1z",
+            "title": "",
+            "desc": "A complete guide showcasing my daily 30-minute Aimlabs routines for tracking, flicking, and click-timing adjustments.",
+            "tags": [
+                "Aimlabs",
+                "Aiming",
+                "Routine",
+                "Guide"
+            ],
+            "active": false
+        },
+        {
+            "url": "https://www.youtube.com/live/m8n3nrs7sm8?si=q9txb8IIOTNOLTqV",
+            "title": "",
+            "desc": "A highlights edit featuring aggressive Jett dash mechanics, ultimate knives kills, and mid-air headshots on Sunset map.",
+            "tags": [
+                "Valorant",
+                "Jett",
+                "Sunset",
+                "Aces"
+            ],
+            "active": false
+        },
+        {
+            "url": "https://www.youtube.com/live/rMh1Gbz6t8o?si=ZyHXJZ_IlRXdcfgG",
+            "title": "",
+            "desc": "A comprehensive video showing 10 hidden off-angle Sage wall boost coordinates on Bind, Split, and Ascent maps.",
+            "tags": [
+                "Valorant",
+                "Sage",
+                "Boosts",
+                "Tricks"
+            ],
+            "active": false
+        }
+    ],
+    "valorant": {
+        "override_enabled": false,
+        "rank": "Diamond 2",
+        "peak_rank": "Diamond 3",
+        "kd": "0.94",
+        "headshot": "22.3%",
+        "winrate": "49.2%",
+        "clan": "NA",
+        "api_key": "HDEV-47711daa-62a2-4ed6-8150-175d540985ab",
+        "riot_name": "Auroraxyt",
+        "riot_tag": "live",
+        "region": "apac"
+    }
+}
